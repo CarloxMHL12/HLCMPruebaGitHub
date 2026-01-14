@@ -12,7 +12,7 @@ namespace PL
         {
             Console.WriteLine("Bienvenidos a la Calculadora");
 
-            Console.ReadKey();
+            Console.WriteLine("RESTAAJJAJAJAJA");
         }
     }
 }
